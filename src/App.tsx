@@ -46,7 +46,7 @@ function App() {
             <div className="hero-meta"><span>团队<strong>韭菜煉金師</strong></span><span>项目定位<strong>AI 驱动人才就业服务</strong></span></div>
           </div>
           <figure className="hero-visual">
-            <img src="/assets/hero/project-key-visual.jpg" width="1920" height="1080" alt="澳琴智聘项目主视觉，展示澳门与横琴人才连接、岗位匹配与政策服务界面" loading="eager" fetchPriority="high" />
+            <img src="/assets/hero/project-key-visual.png" width="1672" height="941" alt="澳琴智聘项目主视觉，展示澳门与横琴人才连接、岗位匹配与政策服务界面" loading="eager" fetchPriority="high" />
             <figcaption>项目主视觉 · 澳门 × 横琴 AI Employment Platform</figcaption>
           </figure>
         </div>
