@@ -40,17 +40,25 @@ function App() {
         <div className="shell hero-inner">
           <div className="hero-copy">
             <div className="hero-kicker">MACAU × HENGQIN / EMPLOYMENT CONNECTION</div>
-            <h1 id="hero-title">澳琴智聘<br />就業平台<span>AUQIN CAREER LINK</span></h1>
+            <h1 id="hero-title">澳琴智聘<br />就業平台</h1>
             <p className="hero-phrase">让每一份能力，在澳琴被看见。</p>
             <p className="hero-positioning">连接澳琴机会，匹配更清晰的职业未来。</p>
             <div className="hero-meta"><span>团队<strong>韭菜煉金師</strong></span><span>项目定位<strong>AI 驱动人才就业服务</strong></span></div>
           </div>
           <figure className="hero-visual">
-            <img src="/assets/hero/project-key-visual.png" width="1672" height="941" alt="澳琴智聘项目主视觉，展示澳门与横琴城市连接、AI服务与平台界面" loading="eager" fetchPriority="high" />
+            <img src="/assets/hero/project-key-visual.jpg" width="1920" height="1080" alt="澳琴智聘项目主视觉，展示澳门与横琴人才连接、岗位匹配与政策服务界面" loading="eager" fetchPriority="high" />
             <figcaption>项目主视觉 · 澳门 × 横琴 AI Employment Platform</figcaption>
           </figure>
         </div>
       </section>
+
+      <section className="team" id="team"><div className="shell"><SectionHeader eyebrow="团队成员" title="把不同的专业，接入同一条职业连接线。" />
+        <div className="team-grid reveal">{members.map((member) => <article className={`member ${member.leader ? "leader" : ""}`} key={member.name}>
+          {member.photo ? <img className="member-photo" src={member.photo} alt={member.name} /> : <div className="avatar-pending" aria-label="赵扬头像待补充">头像待补充</div>}
+          {/* TODO: Replace 赵扬's marked avatar container when the source photo is supplied. */}
+          <span className="role-chip">{member.role}</span><h3>{member.name}</h3><p>{member.intro}</p><div className="skills-pending">{member.skills?.length ? <div className="skill-list" aria-label={`${member.name}的技能标签`}>{member.skills.map((skill) => <span className="skill-tag" key={skill}>{skill}</span>)}</div> : "技能标签：待补充"}</div>
+        </article>)}</div>
+      </div></section>
 
       <section className="intro" aria-labelledby="intro-title"><div className="shell intro-grid reveal">
         <div className="intro-stamp"><p>项目名称</p><strong>澳琴智聘<br />就業平台</strong><p>Macau × Hengqin AI Employment Platform</p></div>
@@ -58,14 +66,6 @@ function App() {
           <p className="intro-text">澳琴智聘以人工智能为核心，通过人才画像、岗位匹配和政策导航，打通澳门居民通往横琴及大湾区就业发展的信息壁垒，打造澳门人才融入湾区发展的智能入口。</p>
           <div className="intro-facts"><div className="fact"><span>团队名称</span><strong>韭菜煉金師</strong></div><div className="fact"><span>Slogan</span><strong>AI赋能人才发展，智通澳门人才新机遇。</strong></div></div>
         </div>
-      </div></section>
-
-      <section className="team" id="team"><div className="shell"><SectionHeader eyebrow="团队成员" title="把不同的专业，接入同一条职业连接线。" />
-        <div className="team-grid reveal">{members.map((member) => <article className={`member ${member.leader ? "leader" : ""}`} key={member.name}>
-          {member.photo ? <img className="member-photo" src={member.photo} alt={member.name} /> : <div className="avatar-pending" aria-label="赵扬头像待补充">头像待补充</div>}
-          {/* TODO: Replace 赵扬's marked avatar container when the source photo is supplied. */}
-          <span className="role-chip">{member.role}</span><h3>{member.name}</h3><p>{member.intro}</p><div className="skills-pending">技能标签：待补充</div>
-        </article>)}</div>
       </div></section>
 
       <section className="project" id="project"><div className="shell"><SectionHeader eyebrow="我们做什么" title="职业规划、岗位匹配到政策服务的一站式智能就业解决方案。" lead="整合澳门与横琴岗位和政策、AI驱动的跨境职业规划+就业匹配+政策导航平台。" />

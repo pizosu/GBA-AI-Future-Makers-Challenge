@@ -1,11 +1,11 @@
-export type Member = { name: string; role: string; intro: string; photo?: string; leader?: boolean };
+export type Member = { name: string; role: string; intro: string; photo?: string; leader?: boolean; skills?: string[] };
 export type TextBlock = { title: string; text: string };
 
 export const members: Member[] = [
-  { name: "李耀祖", role: "队长", intro: "华南理工大学软件工程本科大三学生，来自澳门", photo: "/assets/word-media/image1.jpeg", leader: true },
-  { name: "陈国源", role: "方案设计", intro: "来自华南理工大学23级公共管理学院行政管理专业研究生的澳门人", photo: "/assets/word-media/image2.jpeg" },
-  { name: "苏振升", role: "后端", intro: "广州大学人工智能硕士研二学生，来自广东", photo: "/assets/word-media/image3.jpeg" },
-  { name: "赵扬", role: "算法", intro: "广州大学硕士研二学生，来自湖南" },
+  { name: "李耀祖", role: "队长", intro: "华南理工大学软件工程本科大三学生，来自澳门", photo: "/assets/word-media/image1.jpeg", leader: true, skills: ["Python", "AI Agent", "软件开发"] },
+  { name: "陈国源", role: "方案设计", intro: "来自华南理工大学23级公共管理学院行政管理专业研究生的澳门人", photo: "/assets/word-media/image2.jpeg", skills: ["数据分析", "方案设计", "风险预案与应急流程", "指标评估"] },
+  { name: "苏振升", role: "后端", intro: "广州大学人工智能硕士研二学生，来自广东", photo: "/assets/word-media/image3.jpeg", skills: ["Python", "java", "AI Agent", "软件开发"] },
+  { name: "赵扬", role: "算法", intro: "广州大学硕士研二学生，来自湖南", skills: ["Python", "LLM"] },
 ];
 
 export const functions = [

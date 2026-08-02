@@ -28,3 +28,4 @@ section{padding:120px 0}.intro{background:var(--mist)}.intro-grid{display:grid;g
 @media(max-width:520px){.hero-phrase{font-size:22px;white-space:normal}}
 .process-only{margin-top:63px}.footer-grid{grid-template-columns:1fr}
 @media(max-width:860px){.process-only{margin-top:42px}}
+.skill-list{display:flex;flex-wrap:wrap;gap:6px}.skill-tag{padding:4px 6px;border:1px solid #91bcb1;color:#176d65;background:#edf7f0;font:700 10px/1 var(--mono);letter-spacing:.01em}.leader .skill-tag{border-color:rgba(232,215,171,.56);color:var(--sand);background:rgba(232,215,171,.08)}
